@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.4.2] - 2026-12-10
+
+- rclone 1.76.1 (upstream's release binary, pinned by its SHA-256; released by the release-following workflow).
+
 ## [0.4.1] - 2026-11-18
 
 - **A look at the backups on a cloud target no longer fills the log with failed downloads.** The system reads only

@@ -6,7 +6,7 @@
     "de": "Cloud-Speicher als Sicherungsziel, und Kopieraufträge für Ordner des Systems",
     "en": "Cloud storage as a backup target, and copy jobs for folders of the system"
   },
-  "version": "0.4.1",
+  "version": "0.4.2",
   "homepage": "https://github.com/openccu-lite/lite-addon-sync",
   "licence": "MIT",
   "changelog": "https://github.com/openccu-lite/lite-addon-sync/blob/main/CHANGELOG.md",
